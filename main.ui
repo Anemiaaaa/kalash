@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>600</width>
+    <height>500</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Hotel App</string>
+  </property>
+
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+
+    <item>
+     <widget class="QTabWidget" name="tabWidget">
+
+      <!-- ================= TAB 1 ================= -->
+      <widget class="QWidget" name="tab_form">
+       <attribute name="title">
+        <string>Бронирование</string>
+       </attribute>
+
+       <layout class="QVBoxLayout" name="layout_form">
+
+        <item>
+         <widget class="QLabel" name="labelTitle">
+          <property name="text">
+           <string>Добро пожаловать в отель</string>
+          </property>
+         </widget>
+        </item>
+
+        <!-- ФИО -->
+        <item>
+         <widget class="QLineEdit" name="editLastName">
+          <property name="placeholderText">
+           <string>Фамилия</string>
+          </property>
+         </widget>
+        </item>
+
+        <item>
+         <widget class="QLineEdit" name="editFirstName">
+          <property name="placeholderText">
+           <string>Имя</string>
+          </property>
+         </widget>
+        </item>
+
+        <item>
+         <widget class="QLineEdit" name="editEmail">
+          <property name="placeholderText">
+           <string>Почта</string>
+          </property>
+         </widget>
+        </item>
+
+        <!-- Радио кнопки -->
+        <item>
+         <widget class="QRadioButton" name="radioBreakfast">
+          <property name="text">
+           <string>Завтрак (10€)</string>
+          </property>
+         </widget>
+        </item>
+
+        <item>
+         <widget class="QRadioButton" name="radioSpa">
+          <property name="text">
+           <string>SPA (30€)</string>
+          </property>
+         </widget>
+        </item>
+
+        <item>
+         <widget class="QRadioButton" name="radioParking">
+          <property name="text">
+           <string>Парковка (5€)</string>
+          </property>
+         </widget>
+        </item>
+
+        <item>
+         <widget class="QRadioButton" name="radioTransfer">
+          <property name="text">
+           <string>Трансфер (20€)</string>
+          </property>
+         </widget>
+        </item>
+
+        <!-- Даты -->
+        <item>
+         <widget class="QLabel" name="labelCheckIn">
+          <property name="text">
+           <string>Дата заезда</string>
+          </property>
+         </widget>
+        </item>
+
+        <item>
+         <widget class="QDateEdit" name="dateCheckIn">
+          <property name="calendarPopup">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+
+        <item>
+         <widget class="QLabel" name="labelCheckOut">
+          <property name="text">
+           <string>Дата выезда</string>
+          </property>
+         </widget>
+        </item>
+
+        <item>
+         <widget class="QDateEdit" name="dateCheckOut">
+          <property name="calendarPopup">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+
+        <!-- Кнопка -->
+        <item>
+         <widget class="QPushButton" name="btnSubmit">
+          <property name="text">
+           <string>Оформить заказ</string>
+          </property>
+         </widget>
+        </item>
+
+       </layout>
+      </widget>
+
+      <!-- ================= TAB 2 ================= -->
+      <widget class="QWidget" name="tab_table">
+       <attribute name="title">
+        <string>Заказы</string>
+       </attribute>
+
+       <layout class="QVBoxLayout" name="layout_table">
+        <item>
+         <widget class="QTableView" name="tableViewBookings"/>
+        </item>
+       </layout>
+      </widget>
+
+     </widget>
+    </item>
+
+   </layout>
+  </widget>
+
+  <resources/>
+  <connections/>
+ </widget>
+</ui>
