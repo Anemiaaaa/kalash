@@ -1,0 +1,29 @@
+-- создаём БД
+CREATE DATABASE IF NOT EXISTS hotel
+CHARACTER SET utf8mb4
+COLLATE utf8mb4_unicode_ci;
+
+USE hotel;
+
+-- удаляем таблицу если пересоздаёшь
+DROP TABLE IF EXISTS bookings;
+
+-- создаём таблицу
+CREATE TABLE bookings (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+
+    last_name VARCHAR(100) NOT NULL,
+    first_name VARCHAR(100) NOT NULL,
+    email VARCHAR(150) NOT NULL,
+
+    service VARCHAR(100) NOT NULL,
+    price INT NOT NULL,
+
+    check_in DATE NOT NULL,
+    check_out DATE NOT NULL,
+
+    days INT NOT NULL,
+    total INT NOT NULL,
+
+    created_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
